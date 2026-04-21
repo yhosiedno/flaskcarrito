@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agregar Producto</title>
+</head>
+<body style="font-family: Arial; text-align:center; background-color:#f2f2f2;">
+
+<h1 style="color:#333;">Agregar producto</h1>
+
+<form action="/agregar" method="POST" 
+      style="background:white; padding:20px; display:inline-block; border-radius:10px;">
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required style="padding:8px;"><br><br>
+
+    <label>Precio:</label><br>
+    <input type="number" name="precio" required style="padding:8px;"><br><br>
+
+    <button type="submit" 
+            style="padding:10px; background:#28a745; color:white; border:none;">
+        Agregar
+    </button>
+</form>
+
+<br><br>
+
+<a href="/carrito" style="text-decoration:none; font-weight:bold;">
+    Ver carrito
+</a>
+
+</body>
+</html>
